@@ -29,6 +29,7 @@ Files are either files that get deployed, or files that do not get deployed.
     - SqlServer
 - custom required files - sometimes a template file may be populated or perhaps a key file will need to be included with a file in some way. there are many examples but the most common currently are excel templates that are opened and then populated prior to sending to some destination or certificite files required by various jobs.
 - additional documentation - in very rare instances, there is a need to have some document readily available to open like a pdf or mapping file. in those cases, the file will be copied separately. typically, these files are simply included in the spec.msg file if needed.
+- deployment script - currently i deploy everything using a shared script via this command `iex (irm https://raw.githubusercontent.com/royashbrook/PSAgentDeploy/main/deploy.ps1)`. for my profile, i currently simply map this to the command 'push' and then run it when it is time to deploy. it's not part of this template, but worth mentioning as it is part of my current process for managing these jobs.
 
 ## Detailed File Information
 TODO: add more details on the files as many of them have some notes or require some context.
@@ -49,30 +50,3 @@ deploy script standardized/centralized completely and deploy config migrated to 
 see release notes
 # Legal and Licensing
 PSAgentTemplate is licensed under the MIT license.
-
-
-__*template readme.md starts below this line. delete this line and all above.*__
-# README.md
-
-## Summary
-
-This process gets data from X and uses it to do Y
-
-## Contacts
-
-- Internal
-  - IT - Roy Ashbrook
-  - Business Contacts - Varies
-- External
-
-```
-usually this is just copy/pasted from a customers email signature
-```
-
-## Deployment
-
-- Clone locally
-- Confirm settings.json
-- `iex (irm https://raw.githubusercontent.com/royashbrook/PSAgentDeploy/main/deploy.ps1)`
-  
-_Note: To update, re-run `iex command`_
