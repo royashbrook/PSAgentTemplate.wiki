@@ -10,7 +10,6 @@ Files are either files that get deployed, or files that do not get deployed.
 ## Files that do not get deployed
 - .gitignore - for use with github
 - LICENSE - for use with github
-- deploy.ps1 - this is the standardized script for deploying the jobs
 
 ## Files that do get deployed
 - spec.msg - email file with any rich content i want to include as documentation. may have attachments, etc. mostly to provide context to future support staff
